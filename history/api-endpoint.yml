@@ -1,7 +1,7 @@
 url: https://api.checklyhq.com/v1/check-statuses/$CHECKLY_ENDPOINT_FORUM_URL
 status: up
 code: 200
-responseTime: 197
-lastUpdated: 2026-11-30T03:52:01.826Z
+responseTime: 162
+lastUpdated: 2026-12-01T11:22:51.786Z
 startTime: 2022-07-14T15:49:41.000Z
 generator: Upptime <https://github.com/upptime/upptime>
